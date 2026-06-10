@@ -112,7 +112,7 @@ Across these cases, I assume:
 
 ## About Me
 
-I currently work as a Senior Software Developer while also coordinating and leading IT project activities within my organization.
+I currently work as a Software Engineer while also coordinating and leading IT project activities within my organization.
 
 Over the past year, I have become increasingly involved in project planning, stakeholder communication, delivery coordination, risk management, and cross-functional collaboration.
 
